@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jegyfoglalás - NeonPulse Club</title>
+    <link rel="stylesheet" href="formazasok.css">
+    <link rel="stylesheet" href="elrendezes.css">
+    <link rel="stylesheet" href="navigacio.css">
+    <link rel="stylesheet" href="urlap.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Dr. House</div>
+    <nav>
+        <a href="index.html">Események</a>
+        <a href="urlap.html">Jegyfoglalás</a>
+    </nav>
+</header>
+
+<main>
+
+    <h1>Jegyfoglalás</h1>
+
+    <form>
+
+        <label>Név:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Esemény kiválasztása:</label>
+        <select>
+            <option>Techno Night</option>
+            <option>Retro 2000’s Party</option>
+            <option>Latin Fiesta</option>
+            <option>Danza kuduro</option>
+            <option>Neon Techno night</option>
+            <option>Latin Fiesta</option>
+            <option>Retro 90's Party</option>
+            <option>Latin Heat</option>
+            <option>Glow Party</option>
+            <option>Dj Battle Night</option>
+        </select>
+
+        <label>Résztvevők száma:</label>
+        <input type="number" min="1" max="10">
+
+        <label>Részvételi típus:</label>
+        <div class="radio-csoport">
+            <input type="radio" name="tipus"> Normál
+            <input type="radio" name="tipus"> VIP
+        </div>
+
+        <label>Megjegyzés:</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Küldés</button>
+
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 NeonPulse Club – Budapest</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+body{
+    background-image: url('képek/purty.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: auto;
+    gap: 10px;
+    background-color: rgba(109, 101, 101, 0.658);
+    padding: 50px;
+    border: 3px solid black;
+    border-radius: 10%;
+}
+
+input, select, textarea {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background-color: #ff00cc;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cc0099;
+}

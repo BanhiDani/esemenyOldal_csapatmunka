@@ -1,0 +1,86 @@
+/* Események konténer */
+.esemenyek {
+    display: flex;
+    flex-wrap: wrap;              /* Több sorba törés */
+    justify-content: center;      /* Vízszintes középre igazítás */
+    gap: 30px;                    /* Térköz a kártyák között */
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* Egy kártya */
+.kartya {
+    flex: 0 0 calc(33.333% - 30px);   /* 3 oszlop */
+    background-color: #1c1c1c;
+    background-image: url();
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+/* Hover effekt */
+.kartya:hover {
+    transform: scale(1.05);
+}
+
+/* Cím */
+.kartya h3 {
+    margin-bottom: 10px;
+}
+
+/* Szöveg */
+.kartya p {
+    margin: 5px 0;
+}
+
+#techno {
+    background-image: url("képek/kartya1.jpg");
+}
+
+#retro {
+    background-image: url("képek/kartya2.jpg");
+}
+
+#latin {
+    background-image: url("képek/kartya9.jpg");
+}
+
+#danza {
+    background-image: url("képek/kartya3.jpg");
+}
+
+#neon {
+    background-image: url("képek/kartya4.jpg");
+}
+
+#party {
+    background-image: url("képek/kartya5.jpg");
+}
+
+#heat {
+    background-image: url("képek/kartya6.jpg");
+}
+
+#glow {
+    background-image: url("képek/kartya7.jpg");
+}
+
+#battle {
+    background-image: url("képek/kartya8.jpg");
+}
+
+@media (max-width: 900px) {
+    .kartya {
+        flex: 0 0 calc(50% - 30px);  /* 2 oszlop tablet */
+    }
+}
+
+@media (max-width: 600px) {
+    .kartya {
+        flex: 0 0 100%;  /* 1 oszlop mobil */
+    }
+}
